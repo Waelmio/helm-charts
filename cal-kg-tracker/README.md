@@ -1,6 +1,6 @@
 # cal-kg-tracker Helm Chart
 
-Helm chart for the [cal-kg-tracker](https://github.com/Waelmio/cal-kg-tracker) weight loss tracker application.
+Helm chart for [Entropy](https://github.com/Waelmio/Entropy), a weight and calories tracker.
 
 # Install
 

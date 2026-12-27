@@ -1,4 +1,4 @@
-Weight Loss Tracker has been deployed.
+Entropy has been deployed.
 
 Get the application URL:
 {{- if .Values.ingress.enabled }}

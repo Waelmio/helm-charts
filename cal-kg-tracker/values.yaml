@@ -8,7 +8,7 @@ strategy:
     maxUnavailable: 1
 
 image:
-  repository: ghcr.io/waelmio/cal-kg-tracker
+  repository: ghcr.io/waelmio/entropy
   pullPolicy: IfNotPresent
   # Overrides the image tag whose default is the chart appVersion.
   tag: ""
