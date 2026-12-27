@@ -2,8 +2,20 @@ apiVersion: v1
 entries:
   cal-kg-tracker:
   - apiVersion: v2
+    appVersion: 1.5.0
+    created: "2026-12-27T11:02:43.0678134+01:00"
+    description: A Helm chart for my Weight Loss Tracker application.
+    digest: 156c89b79d9f5ebedbe2329c79b9077646fb2c3134c5b6a55c5afffaf05d4086
+    name: cal-kg-tracker
+    sources:
+    - https://github.com/Waelmio/cal-kg-tracker
+    type: application
+    urls:
+    - https://waelmio.github.io/helm-charts/cal-kg-tracker-1.5.0.tgz
+    version: 1.5.0
+  - apiVersion: v2
     appVersion: 1.3.2
-    created: "2026-11-25T17:23:18.711351679+01:00"
+    created: "2026-12-27T11:02:43.067407561+01:00"
     description: A Helm chart for my Weight Loss Tracker application.
     digest: b5d40b2de9780382f1fccd500366f33a0827e201f90bda37908dc22b56ea8229
     name: cal-kg-tracker
@@ -15,7 +27,7 @@ entries:
     version: 1.3.2
   - apiVersion: v2
     appVersion: 1.2.0
-    created: "2026-11-25T17:23:18.711049747+01:00"
+    created: "2026-12-27T11:02:43.066826823+01:00"
     description: A Helm chart for my Weight Loss Tracker application.
     digest: 6881a7a2f823f2c2c36aaae96d6b89bae0f6542e69c5c8a19718e615a102498c
     name: cal-kg-tracker
@@ -28,7 +40,7 @@ entries:
   cloudreve:
   - apiVersion: v2
     appVersion: 4.15.0
-    created: "2026-11-25T17:23:18.713741314+01:00"
+    created: "2026-12-27T11:02:43.0696519+01:00"
     description: A CloudReve Helm chart for Kubernetes
     digest: a10cf6980eb47ed528c42f5cccf23aa2d99d74d2d05f32f2da6438af5ee8d216
     name: cloudreve
@@ -38,7 +50,7 @@ entries:
     version: 0.3.0
   - apiVersion: v2
     appVersion: 4.10.1
-    created: "2026-11-25T17:23:18.712608563+01:00"
+    created: "2026-12-27T11:02:43.069031491+01:00"
     description: A CloudReve Helm chart for Kubernetes
     digest: 4c9011b887d5044f8d83451b67c6346cb673deff524de4cae5c62211438166fa
     name: cloudreve
@@ -48,7 +60,7 @@ entries:
     version: 0.2.0
   - apiVersion: v2
     appVersion: 4.10.1
-    created: "2026-11-25T17:23:18.711994386+01:00"
+    created: "2026-12-27T11:02:43.068406436+01:00"
     description: A CloudReve Helm chart for Kubernetes
     digest: 7f38143fab9767c85da1fc3f8a9b47d26178540c3b9f83b708be45c88f931f23
     name: cloudreve
@@ -59,7 +71,7 @@ entries:
   technitium:
   - apiVersion: v2
     appVersion: 15.2.0
-    created: "2026-11-25T17:23:18.714501656+01:00"
+    created: "2026-12-27T11:02:43.070433675+01:00"
     description: A Helm chart for Technitium DNS Server
     digest: 20686bdf3f88b156957bd73047776c64164c87ab68271ca2a69924dbaba79707
     name: technitium
@@ -67,4 +79,4 @@ entries:
     urls:
     - https://waelmio.github.io/helm-charts/technitium-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-25T17:23:18.710641328+01:00"
+generated: "2026-12-27T11:02:43.066154249+01:00"
